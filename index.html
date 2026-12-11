@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Món Quà Kính Tặng Ba Hoà — Phạm Xuân Hòa</title>
+  <meta name="description" content="Món quà gửi tặng Ba Hoà - Chúc Ba Hoà luôn tươi khoẻ và bình an _ Ngân Đỗ _ 0902.65.2225" />
+
+  <!-- Google Fonts hỗ trợ đầy đủ dấu tiếng Việt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Âm nhạc nền: Tay Trái Chỉ Trăng -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/audio/tay-trai-chi-trang.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Thiệp Mở Đầu (Welcome Overlay) -->
+  <div id="welcomeOverlay" class="welcome-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="welcome-card">
+      <div class="golden-corner tl"></div>
+      <div class="golden-corner tr"></div>
+      <div class="golden-corner bl"></div>
+      <div class="golden-corner br"></div>
+
+      <p class="eyebrow-label">ẤN PHẨM QUÀ TẶNG KÍNH YÊU · 6 TRANG LỘC</p>
+      <div class="welcome-avatar-ring">
+        <img src="assets/images/avatar.jpg" alt="Chân dung Ba Hoà — Phạm Xuân Hòa" class="welcome-avatar" />
+      </div>
+      <h1 id="welcomeTitle" class="welcome-title">Kính Tặng Ba Hoà</h1>
+      <p class="welcome-subtitle">Phạm Xuân Hòa · Điểm Tựa Vững Chãi Của Gia Đình</p>
+      <div class="golden-divider" aria-hidden="true"><span>✦</span></div>
+      <p class="welcome-note">
+        Gói trọn lòng hiếu thảo cùng giai điệu <em>“Tay Trái Chỉ Trăng”</em>,<br />
+        con kính chúc Ba luôn tươi khoẻ, bình an và ngập tràn niềm vui.
+      </p>
+      <button id="openGiftBtn" class="btn-gold-cta" type="button">
+        <span>Chạm Để Mở Món Quà</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Thanh điều khiển nổi (Nhạc nền & Cỡ chữ) -->
+  <header class="top-utility-bar" aria-label="Thanh công cụ trợ năng và âm nhạc">
+    <div class="brand-mark">
+      <span class="brand-dot" aria-hidden="true">✦</span>
+      <span class="brand-text">Ba Hoà · Lộc Trường Thọ</span>
+    </div>
+    <div class="utility-controls">
+      <div class="font-controls" role="group" aria-label="Điều chỉnh cỡ chữ">
+        <button id="fontDecBtn" class="util-btn" type="button" title="Thu nhỏ chữ" aria-label="Thu nhỏ cỡ chữ">A-</button>
+        <button id="fontIncBtn" class="util-btn" type="button" title="Phóng to chữ" aria-label="Tăng cỡ chữ">A+</button>
+      </div>
+      <button id="musicToggleBtn" class="util-btn music-btn" type="button" aria-pressed="false" title="Bật / Tắt nhạc nền Tay Trái Chỉ Trăng">
+        <span class="music-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span id="musicStatusText">Nhạc: Tắt</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Không gian trình diễn 6 Trang Lộc (4D Book Stage) -->
+  <main id="stage" class="book-stage" aria-live="polite">
+
+    <!-- TRANG LỘC 1: CHÀO ĐÓN & CHÂN DUNG KÍNH YÊU (Cân bằng đối xứng) -->
+    <section class="loc-page is-active" data-page="1" aria-label="Trang Lộc 1: Chào đón và Chân dung kính yêu">
+      <div class="editorial-grid">
+        <div class="col-12 symmetric-hero">
+          <p class="eyebrow-label">TRANG LỘC 01 · KHỞI NGUỒN ÁNH TRĂNG</p>
+          <h1 class="display-title">Ba Hoà — Phạm Xuân Hòa</h1>
+          <p class="subtitle-role">Bờ Vai Vững Chãi · Tấm Lòng Bao Dung &amp; Hiền Hòa</p>
+
+          <div class="hero-frame-pair">
+            <figure class="cover-frame golden-card">
+              <img src="assets/images/cover.jpg" alt="Khoảnh khắc trang trọng của Ba Hoà" class="rule-of-thirds-img" />
+              <span class="frame-corner tl"></span>
+              <span class="frame-corner br"></span>
+            </figure>
+            <div class="avatar-medallion">
+              <img src="assets/images/avatar.jpg" alt="Ảnh đại diện Ba Hoà — Phạm Xuân Hòa" class="rule-of-thirds-img" />
+            </div>
+          </div>
+
+          <blockquote class="pull-quote centered-quote">
+            “Tình thương của Ba chẳng cần nhiều lời hoa mỹ, chỉ lặng lẽ hiện hữu trong từng bước đi vững vàng che chở cho cả gia đình.”
+          </blockquote>
+
+          <p class="lead-paragraph centered-lead">
+            Con kính mời <strong>Ba Hoà</strong> mở từng trang quà tặng nhỏ được thực hiện với tất cả lòng biết ơn và hiếu thảo — lưu giữ những khoảnh khắc đẹp và lời chúc sức khỏe bình an gửi tới Ba.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 2: DẤU ẤN & HÀNH TRÌNH CUỘC SỐNG (Bất đối xứng: Chữ trái 61.8% - Ảnh phải 38.2%) -->
+    <section class="loc-page" data-page="2" aria-label="Trang Lộc 2: Dấu ấn và Hành trình cuộc sống">
+      <div class="editorial-grid asymmetric-layout">
+        <div class="col-text golden-major">
+          <p class="eyebrow-label">TRANG LỘC 02 · DẤU ẤN VỮNG VÀNG</p>
+          <h2 class="page-title">Bản Lĩnh, Chân Thành &amp; Hết Lòng Vì Gia Đình</h2>
+          <blockquote class="pull-quote">
+            “Từ mái trường PTTH Yên Sơn năm nào đến hành trình dài vì tổ ấm, Ba luôn giữ trọn sự điềm đạm và trách nhiệm.”
+          </blockquote>
+          <p class="body-copy">
+            Đi qua bao năm tháng nắng mưa, <strong>Ba Hoà (Phạm Xuân Hòa)</strong> — cựu học sinh <strong>Trường PTTH Yên Sơn</strong> — luôn là tấm gương sáng về sự cần cù, ngay thẳng và tình yêu thương sâu sắc dành cho vợ con.
+          </p>
+          <p class="body-copy">
+            Mỗi lời khuyên giản dị nhưng thấm thía của Ba luôn là kim chỉ nam giúp con cháu vững bước, biết sống tử tế, trân trọng gia đình và lạc quan trước mọi thử thách.
+          </p>
+          <div class="info-pills">
+            <span class="pill-item">Cựu Học Sinh PTTH Yên Sơn</span>
+            <span class="pill-item">Điềm Đạm &amp; Vững Vàng</span>
+            <span class="pill-item">Điểm Tựa Gia Đình</span>
+          </div>
+        </div>
+        <div class="col-media golden-minor">
+          <figure class="portrait-card">
+            <img src="assets/images/moment-01.jpg" alt="Khoảnh khắc đời thường của Ba Hoà" class="rule-of-thirds-img" />
+            <figcaption class="card-caption">Nét hiền hòa, điềm đạm và ấm áp tình thân</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 3: ĐAM MÊ & NIỀM VUI THƯỜNG NHẬT (Bất đối xứng đảo chiều: Ảnh trái - Chữ phải) -->
+    <section class="loc-page" data-page="3" aria-label="Trang Lộc 3: Đam mê và Niềm vui thường nhật">
+      <div class="editorial-grid asymmetric-layout reverse-desktop">
+        <div class="col-media golden-minor">
+          <figure class="portrait-card">
+            <img src="assets/images/moment-05.jpg" alt="Ấm trà thanh nhã và chậu tùng xanh mát" class="rule-of-thirds-img" />
+            <figcaption class="card-caption">Phút giây thư thái bên tách trà ấm và cây xanh</figcaption>
+          </figure>
+        </div>
+        <div class="col-text golden-major">
+          <p class="eyebrow-label">TRANG LỘC 03 · AN NHIÊN THƯỜNG NHẬT</p>
+          <h2 class="page-title">Niềm Vui Giản Dị &amp; Tinh Thần Tươi Khoẻ</h2>
+          <blockquote class="pull-quote">
+            “Hạnh phúc của người làm cha đôi khi thật giản đơn: một buổi sáng bình yên, chén trà thơm và thấy con cháu sum vầy khỏe mạnh.”
+          </blockquote>
+          <p class="body-copy">
+            Những ngày thảnh thơi, niềm vui của <strong>Ba Hoà</strong> là chăm chút góc nhà xanh mát, thưởng thức tách trà nóng, lắng nghe giai điệu nhẹ nhàng và chia sẻ những khoảnh khắc đời thường cùng người thân, bạn bè.
+          </p>
+          <p class="body-copy">
+            Con luôn mong Ba giữ mãi tinh thần thư thái, lạc quan và chăm sóc sức khỏe thật tốt để tận hưởng trọn vẹn từng ngày bình yên.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 4: NHỮNG KHOẢNH KHẮC ĐÁNG NHỚ (Phòng trưng bày 6 kỷ niệm + Lightbox) -->
+    <section class="loc-page" data-page="4" aria-label="Trang Lộc 4: Những khoảnh khắc đáng nhớ">
+      <div class="editorial-grid">
+        <div class="col-12 gallery-header">
+          <p class="eyebrow-label">TRANG LỘC 04 · PHÒNG TRƯNG BÀY KỶ NIỆM</p>
+          <h2 class="page-title">Những Khoảnh Khắc Đáng Nhớ Của Ba Hoà</h2>
+          <p class="body-copy gallery-intro">
+            Tuyển chọn 6 khung hình kỷ niệm và sắc thái bình yên kính tặng Ba. Chạm vào từng bức ảnh để xem ở kích thước lớn rõ nét.
+          </p>
+        </div>
+        <div class="col-12">
+          <div class="gallery-grid" id="galleryGrid">
+            <button class="gallery-tile" type="button" data-src="assets/images/cover.jpg" data-caption="Khoảnh khắc rạng rỡ và trang trọng của Ba Hoà">
+              <img src="assets/images/cover.jpg" alt="Khoảnh khắc 1 của Ba Hoà" />
+            </button>
+            <button class="gallery-tile" type="button" data-src="assets/images/moment-01.jpg" data-caption="Dấu ấn đời thường ấm áp tình gia đình">
+              <img src="assets/images/moment-01.jpg" alt="Khoảnh khắc 2 của Ba Hoà" />
+            </button>
+            <button class="gallery-tile" type="button" data-src="assets/images/moment-02.jpg" data-caption="Những ngày bình yên và nụ cười hiền hòa">
+              <img src="assets/images/moment-02.jpg" alt="Khoảnh khắc 3 của Ba Hoà" />
+            </button>
+            <button class="gallery-tile" type="button" data-src="assets/images/moment-03.jpg" data-caption="Kỷ niệm đẹp lưu giữ theo năm tháng">
+              <img src="assets/images/moment-03.jpg" alt="Khoảnh khắc 4 của Ba Hoà" />
+            </button>
+            <button class="gallery-tile" type="button" data-src="assets/images/moment-04.jpg" data-caption="Tinh thần lạc quan và vững chãi">
+              <img src="assets/images/moment-04.jpg" alt="Khoảnh khắc 5 của Ba Hoà" />
+            </button>
+            <button class="gallery-tile" type="button" data-src="assets/images/moment-06.jpg" data-caption="Ánh trăng thanh bình và hàng thông xanh an khang">
+              <img src="assets/images/moment-06.jpg" alt="Khoảnh khắc 6 của Ba Hoà" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 5: LỜI CHÚC TRI ÂN KÍNH GỬI BA HOÀ (Bất đối xứng: Lời chúc trái - Ảnh phải) -->
+    <section class="loc-page" data-page="5" aria-label="Trang Lộc 5: Lời chúc tri ân kính gửi Ba Hoà">
+      <div class="editorial-grid asymmetric-layout">
+        <div class="col-text golden-major">
+          <p class="eyebrow-label">TRANG LỘC 05 · LỜI CHÚC HIẾU THẢO</p>
+          <h2 class="page-title">Kính Chúc Ba Luôn Tươi Khoẻ &amp; Bình An</h2>
+          <div class="poem-box">
+            <p>Công cha như núi Thái Sơn vững chãi,</p>
+            <p>Nghĩa tình sâu nặng chẳng phai nhòa.</p>
+            <p>Con kính chúc Ba luôn tươi khoẻ mãi,</p>
+            <p>Bình an, trường thọ, ấm êm nhà.</p>
+          </div>
+          <p class="body-copy">
+            Con gái <strong>Ngân Đỗ</strong> kính chúc <strong>Ba Hoà</strong> luôn dồi dào sức khỏe, ăn ngon ngủ yên, tinh thần lúc nào cũng vui vẻ, an nhiên và sống thật lâu bên con cháu. Cảm ơn Ba vì tất cả những hy sinh thầm lặng và tình thương bao la dành cho gia đình!
+          </p>
+          <p class="signature-line">— Con gái kính tặng: <strong>Ngân Đỗ</strong> —</p>
+        </div>
+        <div class="col-media golden-minor">
+          <figure class="portrait-card">
+            <img src="assets/images/moment-06.jpg" alt="Cảnh núi non và trăng sáng chúc Ba Hoà bình an" class="rule-of-thirds-img" />
+            <figcaption class="card-caption">Sức khỏe dồi dào, bình an và trường thọ</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 6: KẾT NỐI FACEBOOK & LỜI HẸN SUM VẦY (Cân bằng đối xứng) -->
+    <section class="loc-page" data-page="6" aria-label="Trang Lộc 6: Kết nối Facebook và Lời hẹn sum vầy">
+      <div class="editorial-grid">
+        <div class="col-12 symmetric-closing">
+          <p class="eyebrow-label">TRANG LỘC 06 · KẾT NỐI &amp; SUM VẦY</p>
+          <h2 class="page-title">Giữ Nhịp Kết Nối Yêu Thương</h2>
+
+          <div class="closing-avatar-wrap">
+            <img src="assets/images/avatar.jpg" alt="Ba Hoà — Phạm Xuân Hòa" class="closing-avatar rule-of-thirds-img" />
+          </div>
+
+          <p class="lead-paragraph centered-lead">
+            Mỗi trang lộc khép lại là một lời chúc bình an con gửi tới Ba. Mong Ba luôn thật khỏe mạnh để gia đình mình có thật nhiều dịp sum vầy đầm ấm bên nhau!
+          </p>
+
+          <div class="cta-group">
+            <a href="https://www.facebook.com/phamxuan.hoa.77" target="_blank" rel="noopener noreferrer" class="btn-gold-cta">
+              <span>Kết nối Facebook Chính Chủ</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="gift-message-frame">
+            <p class="gift-message-exact">Món quà gửi tặng Ba Hoà - Chúc Ba Hoà luôn tươi khoẻ và bình an _ Ngân Đỗ _ 0902.65.2225</p>
+            <div class="quick-actions">
+              <a href="https://zalo.me/0902652225" target="_blank" rel="noopener noreferrer" class="btn-outline-emerald">
+                Nhắn Zalo Ngân Đỗ
+              </a>
+              <button type="button" class="btn-outline-emerald copy-phone-btn" data-phone="0902.65.2225">
+                Sao chép SĐT 0902.65.2225
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Thanh điều hướng 6 Trang Lộc -->
+  <nav class="loc-navigation" aria-label="Điều hướng 6 Trang Lộc">
+    <button id="prevPageBtn" class="nav-arrow-btn" type="button" aria-label="Trang trước">
+      ← Trước
+    </button>
+
+    <div class="page-dots" role="tablist" aria-label="Chọn Trang Lộc">
+      <button class="page-dot is-active" type="button" role="tab" aria-selected="true" data-target="1">01</button>
+      <button class="page-dot" type="button" role="tab" aria-selected="false" data-target="2">02</button>
+      <button class="page-dot" type="button" role="tab" aria-selected="false" data-target="3">03</button>
+      <button class="page-dot" type="button" role="tab" aria-selected="false" data-target="4">04</button>
+      <button class="page-dot" type="button" role="tab" aria-selected="false" data-target="5">05</button>
+      <button class="page-dot" type="button" role="tab" aria-selected="false" data-target="6">06</button>
+    </div>
+
+    <button id="nextPageBtn" class="nav-arrow-btn" type="button" aria-label="Trang tiếp theo">
+      Tiếp →
+    </button>
+  </nav>
+
+  <!-- Chân trang chính thức toàn website -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-dedication">Món quà gửi tặng Ba Hoà - Chúc Ba Hoà luôn tươi khoẻ và bình an _ Ngân Đỗ _ 0902.65.2225</p>
+      <div class="footer-actions">
+        <a href="https://zalo.me/0902652225" target="_blank" rel="noopener noreferrer" class="footer-link">Mở Zalo: 0902.65.2225</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <button type="button" class="footer-link copy-phone-btn" data-phone="0902.65.2225">Sao chép số điện thoại</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox xem ảnh lớn -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to" hidden>
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Đóng ảnh">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="assets/images/cover.jpg" alt="Xem ảnh phóng to" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Thông báo sao chép -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
